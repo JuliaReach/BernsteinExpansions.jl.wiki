@@ -6,3 +6,7 @@
 - https://github.com/perrutquist/KroneckerProducts.jl
 - https://github.com/KristofferC/Tensors.jl
 - https://github.com/mcabbott/TensorCast.jl
+
+See also:
+
+- https://discourse.julialang.org/t/outer-broadcasting/22701
