@@ -5,3 +5,4 @@
 - https://github.com/Jutho/TensorOperations.jl
 - https://github.com/perrutquist/KroneckerProducts.jl
 - https://github.com/KristofferC/Tensors.jl
+- https://github.com/mcabbott/TensorCast.jl
