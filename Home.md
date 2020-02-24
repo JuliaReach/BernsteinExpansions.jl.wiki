@@ -4,3 +4,4 @@
 - https://github.com/MichelJuillard/dynare.jl/blob/master/src/linalg/KroneckerUtils.jl
 - https://github.com/Jutho/TensorOperations.jl
 - https://github.com/perrutquist/KroneckerProducts.jl
+- https://github.com/KristofferC/Tensors.jl
