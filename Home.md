@@ -1,0 +1,5 @@
+## Packages to do Kronecker related stuff:
+
+- https://github.com/MichielStock/Kronecker.jl
+- https://github.com/MichelJuillard/dynare.jl/blob/master/src/linalg/KroneckerUtils.jl
+- https://github.com/Jutho/TensorOperations.jl
