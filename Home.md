@@ -11,3 +11,4 @@ See also:
 
 - https://discourse.julialang.org/t/outer-broadcasting/22701
 - https://stackoverflow.com/questions/60399186/julia-multiplication-of-two-arrays
+- https://discourse.julialang.org/t/comparison-of-tensor-packages/11425
