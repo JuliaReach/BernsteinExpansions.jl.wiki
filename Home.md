@@ -17,3 +17,4 @@ See also:
 
 
 - https://interval.louisiana.edu/reliable-computing-journal/volume-17/reliable-computing-17-pp-40-71.pdf
+- Munoz, César, and Anthony Narkawicz. "Formalization of an efficient representation of Bernstein polynomials and applications to global optimization." J. of Automated Reasoning (2011): 748-752. [pdf](https://shemesh.larc.nasa.gov/people/cam/Bernstein/bernstein.pdf)
